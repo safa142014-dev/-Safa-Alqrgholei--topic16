@@ -1,0 +1,38 @@
+Read the following project description and list the potential risks of this project.
+
+Project: Building Control IT System (East Hampshire District Council, England, shared with Havant Borough Council)
+
+Purpose
+The councils want to procure and start using a new IT system for their shared Building Control service. The system should be in operation by January 2019 (planned go-live: 30 January 2019).
+
+Background and drivers for change
+- Building Control checks that building work meets rules on safety, energy efficiency and accessibility. Commercialisation of the service is a key part of the council's corporate strategy: income from commercial work is used to subsidise non-fee-earning work and to contribute to overheads.
+- Drivers for change: pressure on local authority budgets; increased interest and risk after the Grenfell Tower fire; a national shortage of building control surveyors, made worse by growth in construction; loss of market share and of qualified staff to private Approved Inspectors; difficulty recruiting the next generation of professionals; and rising customer expectations driven by technology.
+- The current software, Acolaid, is provided by the supplier IDOX, which is not investing in it and is putting more resources into another product (Uniform). Acolaid does not let officers work in a mobile way. Plans arrive electronically but must be printed before surveyors can go on site. There is no integrated online appointment booking for customers, workflow planning is limited at East Hampshire and absent at Havant, and online payment is not simple.
+- Without a new system, costs will increase and productivity will fall. Surveyors and support staff spend more time on basic administration, which adds stress and makes it harder to recruit qualified staff.
+
+Aims and expected benefits
+- Efficiencies, lower costs and spare capacity to increase income, with a better service for residents and businesses.
+- Mobile working, faster processing, and online submission, appointment booking and payment. A flexible platform that could support a future delivery model such as a local authority trading company.
+- Lower operating costs: the end of the legacy system's annual running cost, 80% less printing and stationery, and 10% less mileage.
+- Staff efficiencies redeployed to commercial work: about 5% of staff time (70 days) at East Hampshire and 3.75% (30 days) at Havant in year 2, and one extra full-time commercial post per authority in each of years 3 to 5.
+- Customer journey mapping to understand customer needs, considering a customer relationship management system, mobile working and online submission.
+
+Options considered
+- Keep the current system: rejected.
+- Include Building Control in the council's wider replacement of its main planning system, due for delivery in 2020: rejected, because it does not meet the timeline for efficiencies and commercialisation.
+- Procure a stand-alone Building Control system now: chosen.
+
+Programme and approach
+- Four phases: Design, Procurement, Implementation and Training.
+- Design started several months earlier and is due to finish on 12 June 2018. The system requirements are being developed at the same time.
+- An invitation to quotation is planned for 13 June 2018 and contract signature for 9 August 2018, subject to Cabinet approval. Go-live is planned for 30 January 2019.
+- The system will be procured through the council's outsourced IT services contract with Capita, possibly using an existing framework to simplify the process, reduce costs and shorten the timeline.
+- Detailed costs will be known only when bids are received.
+- The shares of funding differ between the two councils, based on staff numbers, income and number of applications: East Hampshire has 9.4 Building Control staff and generated about 430 thousand pounds of income in 2016/17; Havant has 5 staff and about 273 thousand pounds.
+
+Organisation and communication
+- A project sponsor (an executive director), a project board (heads of service and a team leader) and a project manager from the council's programme office.
+- User expertise will be drawn from both councils' teams as required.
+- Staff have been briefed and consulted, will help write the user requirements and take part in the selection panel, and will all be involved in implementation and training.
+- The joint committee and Cabinet will receive quarterly updates, and a press release will follow go-live.

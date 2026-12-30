@@ -1,0 +1,12 @@
+"Reference register - project 2 (East Hampshire District Council, Building Control IT System). Source: Cabinet report 24 May 2018, Annex C (paraphrased).",Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8
+,,,,,,,,
+Ref,Short title,Cause / description,Consequence,Category,Consequence rating,Likelihood,Current rating (impact x likelihood),RAG status (source)
+1,Officer time - Programme Office,The Programme Office staff may not be available for the project while the IT transition to the outsourced IT provider (Capita) is under way.,Project management resource is short.,Resources,,,16,G
+2,Officer time - project team,"Officers from the service may not be available for process design, testing and implementation tasks.",Project activities lack service input. Mitigation in the register: manage availability and recruit and retain the full establishment of posts.,Resources,,,16,G
+3,Costs - Capita,Unexpected costs from the outsourced IT provider for hosting or application deployment.,Costs higher than planned.,Cost,,,9,G
+4,Capita - time and availability,"If the system is hosted by Capita, or Capita is needed to deploy the application, Capita may be unavailable to meet the project timescales.",Project timescales not met.,Schedule,,,9,G
+5,Time delays - decision making,Project timescales may be affected by the councils' decision-making process.,Delay.,Schedule,,,3,G
+6,EU procurement,"If EU procurement rules apply, the procurement will take longer.",Impact on project timescales.,Procurement,,,6,G
+7,Software and hardware costs,"Software and hardware costs cannot be accurate until the procurement is done, so they may be higher than anticipated.",Costs higher than anticipated. Mitigation in the register: contingency in the budget and soft market testing.,Cost,,,8,G
+8,Implementation takes longer,Implementation may take longer than expected because of third parties or other service priorities.,Delay.,Schedule,,,9,G
+9,Implementation and service changes not aligned,"The IT implementation must go together with the service redesign for commercialisation; if aspects are not aligned, the benefits of a new system may not be realised.",True benefits not realised and efficiencies lost.,Organizational change,,,15,G
