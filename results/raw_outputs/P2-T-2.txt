@@ -1,0 +1,26 @@
+These risks are assessed as at spring 2018, before design finished. An asterisk (\*) marks a risk that rests on a reasonable inference rather than an explicit statement.
+
+| ID | Risk description | Cause | Consequence | Category |
+|---|---|---|---|---|
+| R01 | Design or requirements are not finished by 12 June 2018 | Requirements are being developed alongside design | The invitation to quotation slips or goes out with weak requirements | Schedule |
+| R02 | Requirements are incomplete or unclear, or differ between the councils | Two teams with different current practice (e.g. workflow planning) must define them | Poor fit, rework, change requests, lost efficiencies | Requirements |
+| R03 | Contract is not signed by 9 August 2018 | About 8 weeks for quotations, evaluation and approval | Implementation is delayed and go-live is at risk | Schedule |
+| R04 | Cabinet approval is delayed or refused | Contract signature depends on it | Procurement stalls or must be reworked | Stakeholders |
+| R05 | Go-live of 30 January 2019 is missed | Under 6 months from contract to implement and train | Delayed benefits and longer reliance on Acolaid | Schedule |
+| R06 | Bids exceed what the councils can afford | Costs unknown until bids arrive; budgets under pressure | Re-scoping, delay or a weaker business case | Cost |
+| R07\* | The councils disagree over cost shares or priorities | Shared service with differing funding shares and size | Delayed decisions or reduced commitment | Stakeholders |
+| R08\* | The Capita route or framework proves unsuitable or slow | Reliance on an outsourced contract; framework use only "possible" | Delay, higher cost or limited supplier choice | Procurement |
+| R09\* | The procurement route does not meet procurement rules | Pressure to simplify and shorten, possibly using a framework | Challenge, delay or re-tender | Legal |
+| R10 | Staff cannot give enough time to requirements, selection, implementation and training | Small teams (9.4 and 5 staff), surveyor shortage, existing workload | Delays, poorer quality, disrupted service | Resources |
+| R11 | Skilled staff leave or posts stay unfilled | National shortage, private competitors, added workload and stress | Loss of knowledge, less capacity | Resources |
+| R12\* | Staff do not fully adopt mobile and new ways of working | Significant change from printed plans and current processes | Productivity and printing and mileage savings are not achieved | Organisational change |
+| R13\* | Data from Acolaid is lost or migrated badly | Replacement of a legacy system | Missing or wrong building control records, delayed go-live | Technical integration |
+| R14 | Online booking, payment, submission or any CRM do not integrate properly | Several new digital functions, some still only being considered | Manual workarounds, weaker customer service | Technical integration |
+| R15\* | The stand-alone system does not fit with the 2020 planning system | Separate procurements on different timelines | Duplication, extra interface cost or early replacement | Technical integration |
+| R16\* | Personal or payment data is exposed | Mobile working and online submission and payment | Data breach, legal penalties, reputational damage | Security |
+| R17 | Acolaid becomes inadequate before replacement | Supplier is not investing in it | Falling productivity, service disruption, higher cost | Technical |
+| R18 | Planned efficiencies, savings or extra posts are not achieved | Benefits depend on adoption, system fit and winning commercial work | Less income to cover non-fee work and overheads | Benefits |
+| R19 | Commercial income does not grow as expected | Competition from Approved Inspectors and recruitment difficulty | Weaker business case and corporate strategy | Commercial |
+| R20\* | The system cannot support a future trading company | Flexibility is an aim but the model is undefined | Costly changes or replacement later | Requirements |
+
+Priority (my judgement): look first at R03, R05 and R10. The timetable is tight, and the same small teams must deliver the project while running the service.

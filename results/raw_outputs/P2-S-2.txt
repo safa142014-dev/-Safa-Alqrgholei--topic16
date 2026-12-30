@@ -1,0 +1,37 @@
+The biggest risk is the timetable. Requirements are still being written as design closes on 12 June 2018, quotations are invited the next day, and go-live is under six months after contract signature, with Christmas in between.
+
+Schedule and procurement
+
+- Rushed or incomplete requirements could lead to the wrong system, change requests and extra cost.
+- Delays in bids, evaluation, Cabinet approval or contract terms could push back go-live.
+- Relying on Capita and an existing framework may limit supplier choice or add delay.
+
+Cost and benefits
+
+- Costs are unknown until bids arrive, and no budget ceiling or contingency is mentioned.
+- Savings in printing, mileage and staff time may not materialise, especially without baseline measures.
+- Freed time may not become income if commercial demand is weak or Approved Inspectors keep winning work.
+- The planned extra commercial posts may be impossible to fill, given the surveyor shortage.
+
+Technical
+
+- Data migration from Acolaid isn't mentioned. Records could be lost or corrupted, and IDOX may be slow to help.
+- No testing, parallel running or fallback plan is described.
+- The new system may not integrate with the 2020 planning system, payments or any CRM.
+- Mobile working could be undermined by poor signal or unsuitable devices.
+- Online submission and payment create data protection and security risks.
+
+People and organisation
+
+- Staff may lack time for requirements, selection and training alongside their normal work.
+- Staff may resist new ways of working, and losing key people would hurt a small team.
+- The two councils may disagree on processes, priorities or cost shares, particularly as Havant has no workflow planning now.
+- Customers may not take up the online services.
+
+Scope and external change
+
+- Customer journey mapping, CRM and a possible trading company could cause scope creep.
+- Regulatory changes after Grenfell could alter what the system must do.
+- The later planning system replacement could make a stand-alone system redundant or duplicate spending.
+
+If you need a risk register, I can score these for likelihood and impact and add owners and mitigations.

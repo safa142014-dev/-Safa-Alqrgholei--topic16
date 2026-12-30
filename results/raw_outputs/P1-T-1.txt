@@ -1,0 +1,27 @@
+| Risk ID | Risk description (what can happen) | Cause | Consequence | Category |
+|---|---|---|---|---|
+| R01 | Customers find the system hard to use or unreliable | Design does not deliver simplicity, reliability or effective self service | Poor customer experience and barriers to use | Customer experience |
+| R02 | Some residents or visitors cannot use the system or pay the correct fare | User needs, including accessibility, are not fully covered | Exclusion, incorrect fares and objective 4 not met | Requirements |
+| R03 | Disability groups' needs are identified late or not adequately met | Insufficient engagement with a group with medium influence and high interest | Rework, opposition and reduced accessibility | Stakeholders |
+| R04 | Fare policy changes require code changes | Key fare elements are not configurable | Slow, costly policy implementation | Requirements |
+| R05 | The solution cannot take advantage of future technology | Current design decisions limit later options | Early obsolescence or costly upgrades | Technical |
+| R06 | Bus validation misses the 300 ms (card) or 500 ms (account/mobile) benchmarks | Devices or processing are too slow | Longer boarding and dwell times | Technical performance |
+| R07 | Significant crowding occurs at off-board touch points | Slow transactions at card devices | Safety issues at stations and stops | Safety / operations |
+| R08 | Fare evasion or fraud is not adequately controlled | Weak validation processes, technology or anti-fraud controls | Lost revenue | Security / revenue protection |
+| R09 | Data quality or coverage falls below the current level | New system or its link with passenger information does not capture location, time and ticket type data well | Weaker real time information and performance management | Data |
+| R10 | Ticketing and real time passenger information do not integrate properly | Interface problems between the two systems | Inaccurate passenger information and data | Technical integration |
+| R11 | Customers cannot use the same media across public transport systems | Incompatibility with other systems, such as Sydney's | Interoperability objective not met | Technical integration |
+| R12 | Other services cannot easily be added to the payment platform | Platform is not designed to be extended to parking, taxis or bike share | Lost integration opportunities or costly modifications | Technical / requirements |
+| R13 | Transition disrupts customers or operations | Change is revolutionary rather than evolutionary | Service disruption and customer dissatisfaction | Transition |
+| R14 | Whole-of-life costs exceed expectations | Maintenance, licensing, card, commission and merchant fee costs are underestimated | Poor value for money | Cost |
+| R15 | Ticket vending machines add higher than expected operating costs | Cash collection costs are not adequately allowed for | Increased operating cost | Cost |
+| R16 | Bus or light rail operators do not support the solution | Operational needs are not reflected in the design | Delays, rework or poor operational adoption | Stakeholders |
+| R17 | The transition is hindered by limited incumbent vendor cooperation | Vendor has high influence and interest, and its interests may differ from the project's | Delay, extra cost or data and integration gaps | Procurement |
+| R18 | Requirements or priorities conflict with the CMTEDD parking project | Poor alignment with a high influence stakeholder | Rework, delay or limited parking integration | Stakeholders |
+| R19 | Recharge agents, Access Canberra or the public resist or are unprepared for changes | High interest groups with low influence are overlooked | Poor adoption, service problems or complaints | Stakeholders |
+
+Limits of this register: R17 and R18 rest mainly on the stakeholder ratings. The description does not report any actual vendor resistance or parking conflict, so validate both.
+
+The text also gives no budget, timeline, procurement approach, privacy obligations or legal requirements. These are gaps to clarify before assessing risks in those areas.
+
+As a next step, I can score these for likelihood and impact and put them in an editable sheet with owners and mitigations.

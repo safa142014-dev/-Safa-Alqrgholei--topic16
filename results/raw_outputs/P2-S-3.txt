@@ -1,0 +1,37 @@
+The biggest risks are the tight timetable, unknown costs and no mention of data migration or testing.
+
+Schedule and procurement
+
+- Design ends on 12 June 2018 and the quotation invitation goes out the next day, while requirements are still being written. Rushed or incomplete requirements could lead to the wrong system or costly changes.
+- Procurement runs over summer and depends on Cabinet approval, so it could easily slip.
+- Under six months from contract to go-live, including Christmas, leaves little time for configuration, testing and training.
+- Relying on Capita or an existing framework could limit supplier choice or add delay.
+
+Financial and benefits
+
+- Bids could exceed what the councils can afford.
+- Savings in printing, mileage and staff time may not materialise, especially if old habits persist.
+- Income growth assumes new commercial posts can be filled despite a national surveyor shortage and competition from Approved Inspectors.
+
+Technical
+
+- Records in Acolaid could be lost or corrupted during migration.
+- The new system may not integrate with finance, payment, customer management or the 2020 planning system, or may be made redundant by the latter.
+- Mobile working could be hampered by poor signal or unsuitable devices.
+- Online submissions and payments bring data protection and cybersecurity risks.
+- IDOX's declining investment makes any delay in leaving Acolaid riskier.
+
+People and operations
+
+- Staff may lack time to help with design, testing and training alongside normal work.
+- Some may resist new ways of working, or leave.
+- Productivity and customer service could dip around go-live.
+- Customers may be slow to use online services.
+
+Governance and external
+
+- The two councils may disagree over requirements, processes or cost shares. Havant's role on the project board is also unclear.
+- Post-Grenfell regulatory changes could alter requirements mid-project.
+- Loss of the project manager or other key people could stall progress.
+
+I can also turn this into a risk register with likelihood, impact, owner and mitigation for each.

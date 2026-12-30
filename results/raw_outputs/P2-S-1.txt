@@ -1,0 +1,39 @@
+The biggest risks are the compressed timeline, unknown costs and no mention of data migration.
+
+Schedule
+
+- Design ends on 12 June and the invitation to quote goes out the next day, while requirements are still being developed. Incomplete or wrong requirements could lead to the wrong system or costly changes.
+- About eight weeks covers bidding, evaluation, Cabinet approval and contract signature. Any slip moves everything after it.
+- Under six months, including Christmas, is allowed for configuration, migration, testing and training.
+
+Financial and procurement
+
+- Costs are unknown until bids arrive, so they may exceed the budget or undermine the business case.
+- Relying on Capita and an existing framework could limit supplier choice, add fees or cause delay.
+- The two councils could disagree over cost shares, especially if costs rise.
+
+Technical
+
+- Records in Acolaid could be lost, corrupted or migrated late. Testing and parallel running aren't mentioned either.
+- The system may not integrate well with planning, payments, mapping or customer management tools, and the 2020 planning system could force rework.
+- Mobile working depends on devices, connectivity and security that the description doesn't cover.
+- Delay would prolong reliance on poorly supported software and its running costs.
+- Building records include personal data, creating data protection and cyber security risks.
+
+People and organisation
+
+- Small, stretched teams may struggle to support the project alongside daily work, causing backlogs or poor testing.
+- Losing key staff could remove essential knowledge.
+- Differing processes at the two councils could complicate design, and Havant's role in governance is unclear.
+- Staff may resist new ways of working or be undertrained.
+
+Benefits and external factors
+
+- Time saved won't become income unless there is demand and capacity to win commercial work.
+- The extra posts may be impossible to fill, and private Approved Inspectors may keep taking market share.
+- Savings on staff time, printing and mileage may be overestimated, particularly without measured baselines.
+- Post-Grenfell regulatory changes could alter system requirements.
+- Customers may be slow to use online services.
+- Adding customer management or trading company features could cause scope creep.
+
+The description also shows no risk register, contingency, budget limit or success measures, which makes these risks harder to control. I can turn this into a risk register with likelihood, impact, owner and mitigation if that would help.

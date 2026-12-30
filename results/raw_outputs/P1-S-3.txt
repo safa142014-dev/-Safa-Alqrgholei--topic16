@@ -1,0 +1,41 @@
+The biggest risks are transition from the incumbent system, account-based performance on buses and integration across multiple operators and agencies.
+
+Technical and operational
+
+- Account-based and mobile validation may miss the 500 ms benchmark, especially with patchy connectivity on buses, slowing boarding.
+- Offline validation and delayed account updates could allow unpaid rides, incorrect fare capping or wrongly blocked cards.
+- Crowding at light rail validators could create safety issues.
+- Real time information may be inaccurate if GPS, communications or ticketing integration fails.
+
+Transition and vendor
+
+- The incumbent vendor has high influence and may resist or delay handover, data migration or interfaces.
+- Running old and new systems in parallel could confuse customers and staff, and lose revenue or card balances.
+- Vendor lock-in or proprietary technology would undermine flexibility, future proofing and extendibility.
+
+Customer and inclusion
+
+- People without bank cards, smartphones or digital skills could be excluded, as could some people with disability.
+- Reduced retail or cash options could disadvantage customers and damage public acceptance.
+
+Security, privacy and data
+
+- Cyberattacks, payment fraud or outages could stop sales or expose personal and travel data.
+- Privacy and payment card obligations (such as PCI DSS) may be underestimated.
+- New data may not match historical definitions, breaking performance reporting.
+
+Financial and strategic
+
+- Merchant fees, commissions, licensing, maintenance and cash collection could push up lifetime costs.
+- Interoperability with Sydney depends on agreements and technology outside the ACT's control.
+- Adding parking, taxis and bike share could cause scope creep.
+- "Configurable" fares may not cover future policy changes, leading to costly variations.
+
+Stakeholder and governance
+
+- Bus, light rail, parking and IT teams may have conflicting priorities and unclear accountability.
+- Disability groups may be engaged too late to shape the design.
+- Whole of Government Banking is rated low interest, yet could delay payment and merchant arrangements.
+- The stakeholder list appears to omit drivers and unions, privacy regulators, Transport for NSW, and student and senior groups.
+
+I can also turn this into a risk register with likelihood, impact, owner and mitigation for each.

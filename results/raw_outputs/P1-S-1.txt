@@ -1,0 +1,44 @@
+The biggest risks are integrating with legacy and light rail systems, a disrupted transition, excluding some users, and misaligned high-influence stakeholders.
+
+Technical
+
+- Integration between ticketing, real time information, light rail, buses, parking and payment systems may fail or run late.
+- Account-based or mobile transactions may miss the 300/500 ms benchmarks, especially with poor connectivity, causing delays and crowding.
+- Outages or inaccurate real time information could stop fare collection and damage public trust.
+- Technology may date quickly, or proprietary designs may lock the government into one vendor.
+- "Configurable" fares may still need costly code changes for policies nobody anticipated.
+
+Security, privacy and data
+
+- Account-based data exposes travel histories and payment details to breaches or misuse.
+- Fraud, cloned media or delayed account updates could cause revenue loss.
+- Historical data may be lost or become incomparable, weakening performance reporting.
+
+Customers
+
+- People with disability, older people, visitors, and those without smartphones or bank cards may be excluded.
+- A confusing interface or incorrect charges could drive complaints and lower patronage.
+- Interoperability with Sydney or other systems may prove unachievable, as it depends on other governments and vendors.
+
+Transition and operations
+
+- The incumbent vendor may not cooperate with handover or data migration.
+- Running old and new systems together could confuse users and lose balances or concessions.
+- Staff, drivers and recharge agents may be inadequately trained or resist changes to their roles.
+
+Stakeholders
+
+- Light rail, bus operations, TCCS and the parking project all have high influence, and their competing requirements could cause delay or scope creep.
+- Disability groups and the public are highly interested but have limited influence, so their needs may surface late.
+- Banking has low interest, which could delay merchant and payment arrangements.
+
+Financial and governance
+
+- Procurement, licensing, commissions, merchant fees, cash handling and maintenance costs may exceed estimates.
+- Extending to taxis, bike share and parking may inflate scope.
+- Changes of government or policy could shift priorities mid-project.
+- Objectives may conflict, such as speed versus fraud checks, or "evolutionary" change versus future proofing.
+
+The ACT's replacement system, MyWay+, launched in late 2024 and drew significant complaints about accessibility and reliability, so check official reviews if your task allows hindsight.
+
+I can turn this into a risk register with likelihood, impact, owner and mitigation if that helps

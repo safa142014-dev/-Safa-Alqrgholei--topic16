@@ -1,0 +1,22 @@
+| Risk ID | Risk description | Cause | Consequence | Category |
+|---|---|---|---|---|
+| R01 | Go-live on 30 January 2019 is missed | Under six months from contract signature for implementation and training | Benefits are delayed and reliance on Acolaid continues | Schedule |
+| R02 | Requirements are incomplete or unstable when quotations are invited | Requirements are developed alongside Design, which ends one day before the invitation is issued | Unsuitable bids, later changes, extra cost and delay | Requirements |
+| R03 | Contract signature slips past 9 August 2018 | Signature depends on Cabinet approval, after quotation and selection | Implementation is compressed or go-live moves | Schedule |
+| R04 | The procurement route takes longer or restricts choice | Reliance on the Capita contract, with use of a framework still only possible | Delay, higher cost or a weaker solution | Procurement |
+| R05 | Bids exceed what the councils can afford | Detailed costs are unknown until bids arrive | Re-approval, reduced scope or a weaker business case | Cost |
+| R06 | The councils disagree on funding, priorities or selection | Shared service with unequal funding shares and differences in size, income and current capability | Slower decisions and compromised requirements | Stakeholders |
+| R07 | Staff cannot give enough time to the project | Small teams and a surveyor shortage, with staff expected to support requirements, selection, implementation and training | Delays, poor input or reduced service and income | Resources |
+| R08 | Qualified staff leave or cannot be replaced | National shortage, competition from Approved Inspectors and administrative stress | Loss of knowledge, and less capacity for the project and commercial work | Resources |
+| R09 | Staff do not fully adopt new ways of working | Shift to mobile, paperless working and changed processes | Printing, mileage and time savings are not achieved | Organisational change |
+| R10 | The system does not deliver the required functions | The product may not adequately support mobile working, workflow, booking, submission and payment | Manual work remains and efficiency falls short | Requirements |
+| R11 | Online booking, submission, payment or any CRM system does not integrate properly | Several functions may depend on connections between systems | Duplicate data entry, errors and poor customer service | Technical integration |
+| R12 | The stand-alone system is incompatible with the planning system due in 2020 | The two systems are procured separately and at different times | Rework, extra interface cost or early replacement | Technical integration |
+| R13 | The system cannot support a future delivery model | Models such as a trading company are not yet defined | Costly changes or another procurement | Strategic |
+| R14 | Customers make little use of online services, or find they do not meet their needs | Customer needs are still to be understood through journey mapping | Weaker service improvement and efficiency | Stakeholders |
+| R15 | Freed staff time does not turn into commercial income | Competition from Approved Inspectors, and staff savings that may not materialise | Less subsidy for non-fee-earning work and overheads | Financial / commercial |
+| R16 | Extra commercial posts in years 3 to 5 are not filled | Surveyor shortage and recruitment difficulties | Planned growth and income are not achieved | Benefits realisation |
+| R17 | Needs change during the project | Increased scrutiny and risk after the Grenfell Tower fire | Requirements change, causing rework or delay | Legal / regulatory |
+| R18 | Senior bodies learn of problems too late to act | The joint committee and Cabinet receive only quarterly updates on a short timeline | Late decisions, unless the project board escalates between updates | Governance |
+
+Gaps to check: the description says nothing about data migration from Acolaid, information security, data protection, testing, the end date of the Acolaid contract, or contingency if go-live slips. These could be significant, but I would confirm the facts before adding them to the register.

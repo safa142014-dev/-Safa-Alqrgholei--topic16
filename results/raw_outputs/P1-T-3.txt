@@ -1,0 +1,25 @@
+| Risk ID | Risk description (what can happen) | Cause | Consequence | Category |
+|---|---|---|---|---|
+| R01 | Customers find the system hard to use or unreliable | Design does not meet the needs for simplicity, reliability and self service | Poor customer experience, barriers to use | Customer experience |
+| R02 | Some residents or visitors cannot pay the correct fare | Design does not accommodate all user groups, including people with disability | Exclusion, incorrect fares, stakeholder complaints | Inclusion / accessibility |
+| R03 | Fare policy changes require code changes | Key fare elements are not configurable | Slow, costly implementation of policy changes | Requirements / flexibility |
+| R04 | The solution cannot take advantage of new technology | Today's design decisions limit later options | Early obsolescence, costly upgrades | Technology |
+| R05 | Other services cannot easily be added to the payment platform | Platform not designed for extension to parking, taxis or bike share | Lost extendibility, rework | Technical integration |
+| R06 | Bus validation is slower than the benchmarks | Card transactions exceed 300 ms, or account-based and mobile exceed 500 ms | Longer boarding and dwell times, reduced efficiency | Performance |
+| R07 | Crowding occurs at off-board validators | Insufficient transaction speed or device capacity at touch points | Safety issues at stations and stops | Safety / operations |
+| R08 | Passengers travel without validating | Weak validation processes or supporting technology | Fare evasion, lost revenue | Revenue protection |
+| R09 | The system is exploited fraudulently | Insufficient security and anti-fraud controls | Financial loss, reduced trust | Security |
+| R10 | Boarding and alighting data is lost or degraded | New system does not match current data quality, or integrates poorly with real time information | Weaker performance measurement and management | Data |
+| R11 | Real time passenger information is inaccurate or unavailable | Poor integration between ticketing data and the information system | Poor customer experience, weaker operations | Technical integration |
+| R12 | Ticketing media cannot be used across other transport systems | Incompatibility with systems such as Sydney's | Interoperability objective not met | Interoperability |
+| R13 | Transition disrupts services or customers | Changeover is too abrupt or poorly managed | Service disruption, user confusion, revenue or data loss | Transition |
+| R14 | The incumbent vendor does not adequately support the transition | High vendor influence, with interests that may not align with the replacement | Delays, extra cost, difficult handover | Procurement |
+| R15 | Lifecycle costs are higher than expected | Maintenance, licensing, card, commission and merchant fee costs are underestimated | Poor value for money | Cost |
+| R16 | Cash handling adds significant cost | Ticket vending machines introduce explicit cash collection costs | Higher operating costs | Cost / operations |
+| R17 | Objectives conflict in design choices | Speed, security, inclusion, flexibility and cost pull in different directions | Compromised objectives, rework, disputes | Requirements |
+| R18 | Bus and light rail operators do not accept the solution | Operational needs are not adequately captured from these high-influence stakeholders | Late changes, delays, operational problems | Stakeholders |
+| R19 | Other key stakeholders' needs surface late | Weak engagement with TCCS, DDTS, the CMTEDD parking project, disability groups, Access Canberra or recharge agents | Changed requirements, resistance, rework | Stakeholders |
+
+These are inferred from the objectives and stakeholder list, so validate causes with the project team. R14 in particular is a potential risk, not evidence about the vendor's intentions.
+
+The description gives no schedule, budget, contract model or privacy and legal requirements, so I haven't raised specific risks on those. They are gaps to clarify, especially as an account-based system is likely to involve personal information.

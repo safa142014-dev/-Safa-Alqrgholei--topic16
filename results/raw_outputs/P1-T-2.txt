@@ -1,0 +1,22 @@
+| Risk ID | Risk description | Cause | Consequence | Category |
+|---|---|---|---|---|
+| R01 | Customers find the system hard to use or unreliable | Weak usability or self-service design; unfamiliar account-based concept | Poor customer experience and new barriers to use | Customer experience |
+| R02 | Some residents or visitors cannot use the system or pay the correct fare | Accessibility needs or different user groups not covered in design | Exclusion, incorrect fares, objections from disability groups | Accessibility / inclusion |
+| R03 | On-board transactions exceed 300 ms (card) or 500 ms (account-based, mobile) | Devices or processing do not meet speed benchmarks | Longer bus boarding and dwell times | Performance |
+| R04 | Crowding builds at off-board touch points | Too few or slow card devices, or poor placement | Safety issues at stations and stops | Safety / operations |
+| R05 | Fare evasion and fraud are not adequately controlled | Weak validation processes, supporting technology or security | Lost revenue and reduced trust | Security / revenue |
+| R06 | Fare policy changes require code changes | Key fare elements are not configurable | Slow, costly implementation of government policy | Requirements / flexibility |
+| R07 | The solution cannot take advantage of future technology | Design choices lock in particular technology or suppliers | Costly upgrades or early replacement | Technology |
+| R08 | Other services (park and ride, taxis, bike share) cannot use the payment platform | Extendibility not built into architecture and contracts | Lost integration benefits and later rework | Technical integration |
+| R09 | Customers cannot use the same media across transport systems, such as Canberra and Sydney | Incompatible media or standards, or no arrangement with other systems | Interoperability objective not met | Technical integration |
+| R10 | Ticketing and real time information do not integrate properly | Interfaces between the two systems fail or are poorly defined | Inaccurate passenger information and performance data | Technical integration |
+| R11 | Data quality or detail falls below current levels | New system does not reliably capture location, time and ticket type | Weaker real time information, planning and performance management | Data |
+| R12 | Transition is disruptive rather than evolutionary | Inadequate migration and cutover planning | Service disruption, customer confusion, revenue and data gaps | Transition |
+| R13 | Incumbent vendor does not support, or delays, the transition | High vendor influence; reliance on the existing system | Delay, extra cost or integration problems | Procurement / stakeholders |
+| R14 | Whole-of-life costs exceed what represents value for money | Maintenance, licensing, card, commission and merchant costs underestimated | Higher cost to the Territory | Cost |
+| R15 | Cash collection adds more cost or complexity than planned | Ticket vending machines at light rail stations and major interchanges | Higher operating costs | Cost / operations |
+| R16 | Bus and light rail operators' needs conflict or are missed | Two high-influence operators with potentially different validation needs | Rework, delay, poor operational fit | Stakeholders |
+| R17 | Alignment with the CMTEDD parking project fails | Differing requirements or timing (the relationship is not described) | Park and ride integration delayed or reworked | Stakeholders / dependency |
+| R18 | Interested but lower-influence groups are not adequately engaged | Public, recharge agents and Access Canberra have limited influence | Missed needs, resistance and slower adoption | Stakeholders |
+
+Limits of this register: the causes and consequences are my professional reading of the description, so validate them with stakeholders. The text gives no schedule, budget or contract details, and says nothing about privacy or legal obligations. I haven't listed risks specific to those, but I'd raise them as questions, especially privacy for an account-based system.

@@ -1,0 +1,25 @@
+| Risk ID | Risk description | Cause | Consequence | Category |
+|---|---|---|---|---|
+| R01 | Requirements are incomplete or unclear when quotations are invited | Requirements are developed alongside Design, which ends one day before the invitation | Unsuitable bids, later changes, rework | Requirements |
+| R02 | The two councils cannot agree common requirements or ways of working | Shared service with differences, e.g. workflow planning is limited at one and absent at the other | Delay, costly configuration, lost efficiencies | Stakeholders |
+| R03 | Procurement takes longer than planned | About 8 weeks from invitation to contract signature, including approval | Late contract and go-live | Schedule |
+| R04 | Cabinet approval is delayed or refused | Contract depends on approval, and costs are unknown until bids arrive | Contract slips or project stops | Governance |
+| R05 | The Capita route or a framework proves slow or restrictive | Reliance on an outsourced contract; framework use is only "possible" | Delay, higher cost, limited supplier choice | Procurement |
+| R06 | Bids cost more than expected | Detailed costs are not yet known | Funding gap, reduced scope, weaker business case | Cost |
+| R07 | The councils dispute their funding shares | Shares differ by staff numbers, income and applications | Delayed approval, strained partnership | Stakeholders |
+| R08 | Implementation and training overrun | Under 6 months from contract to go-live, with a target of January 2019 and a planned date of 30 January | Missed target, delayed benefits | Schedule |
+| R09 | Staff cannot give enough time to the project | Small teams, surveyor shortage, staff involved throughout | Delays, poor testing, lower service and income | Resources |
+| R10 | Key qualified staff leave | Competition from Approved Inspectors, recruitment difficulty, stress | Lost expertise, delay, reduced capacity | Resources |
+| R11 | The system does not deliver effective mobile working | Product may not meet the need to work on site without printed plans | Productivity and savings targets missed | Technical |
+| R12 | Online submission, booking, payment or CRM do not integrate well | Several connected functions, with CRM still only under consideration | Manual workarounds, poor customer service | Technical integration |
+| R13 | The system does not fit the planning system due in 2020 | Building Control is procured separately and earlier | Duplicate data, extra integration cost | Technical integration |
+| R14 | The system cannot support a future delivery model | A trading company is a possibility, not yet a defined requirement | Further changes or replacement | Strategic |
+| R15 | Staff do not fully adopt new ways of working | Major change from paper-based and administrative processes | Efficiencies not achieved | Organisational change |
+| R16 | Staff time savings do not turn into commercial income | Loss of market share, competition, surveyor shortage | Less subsidy and overhead contribution | Benefits |
+| R17 | Extra commercial posts cannot be filled in years 3 to 5 | National shortage and recruitment difficulty | Income growth not achieved | Resources / benefits |
+| R18 | Savings on running costs, printing or mileage fall short | Targets depend on retiring Acolaid and changing how officers work | Weaker return on investment | Cost / benefits |
+| R19 | Acolaid has to be used for longer than planned | Any delay, while IDOX is not investing in it | Higher costs, falling productivity, more stress | Operational |
+
+Highest priority in my judgement: R01, R03, R08 and R09, because the timetable is tight and relies on a small workforce.
+
+Not included, as the description doesn't mention them: data migration from Acolaid, information security and data protection, and business continuity at go-live. I would check all three with the project team.

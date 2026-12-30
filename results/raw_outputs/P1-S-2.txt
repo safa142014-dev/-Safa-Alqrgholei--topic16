@@ -1,0 +1,39 @@
+The biggest risks are complex integration, reliance on the incumbent vendor, exclusion of some users and a difficult transition.
+
+Technology and integration
+
+- Account-based and mobile validation may miss the 500 ms benchmark, slowing boarding and causing crowding.
+- Poor connectivity on buses could disrupt validation, fare capping or real time information.
+- Integrating ticketing, passenger information, light rail, buses, banking and parking may cause delays and unclear fault ownership.
+- Proprietary technology could cause vendor lock-in and undermine configurability and future proofing.
+
+Security, revenue and data
+
+- Account-based ticketing holds travel and payment data, creating privacy, cyber and payment compliance risks.
+- Delayed authorisation, cloned media or faulty validators could increase fraud and lost revenue.
+- Historical data may be lost or become incomparable, weakening performance reporting.
+
+Customers
+
+- People without smartphones or bank cards, people with disability, older people, children and visitors could be excluded.
+- Incorrect fares, confusing interfaces or outages could damage public trust.
+- Inaccurate real time information would undermine the customer experience.
+
+Stakeholders and governance
+
+- The incumbent vendor has high influence and may resist change or withhold cooperation, data or support.
+- Competing priorities among bus, light rail, parking and TCCS could stall decisions.
+- The public and recharge agents have little influence despite high interest, so their needs may be missed.
+- Banking is rated low interest and influence, which seems risky for a payment-heavy system.
+- Transport for NSW is not listed, although Sydney interoperability may depend on it. Privacy regulators and frontline staff are also missing.
+
+Delivery and cost
+
+- Scope creep from taxis, bike share and parking could delay core ticketing.
+- Costs for integration, licences, merchant fees, cash handling and running old and new systems together could be underestimated.
+- A rushed cutover or poor training could disrupt services or strand card balances.
+- Fare policy changes may still need costly vendor work if configurability is poorly specified.
+
+If this is for a case study, the ACT's MyWay+ system launched in late 2024 and drew significant complaints, including about accessibility, so it is worth comparing these risks with what happened.
+
+I can also turn this into a risk register with likelihood, impact, owner and mitigation.
